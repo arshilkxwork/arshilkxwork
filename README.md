@@ -28,7 +28,6 @@ Open pull requests in upstream projects (refreshed automatically).
 
 - [kiwix/kiwix-js#1569](https://github.com/kiwix/kiwix-js/pull/1569) — Start a title search when text arrives without a key press #1568
 - [apache/hugegraph-doc#547](https://github.com/apache/hugegraph-doc/pull/547) — docs(pd): document the periodic leader balance settings
-- [accordproject/template-engine#217](https://github.com/accordproject/template-engine/pull/217) — fix: draft Duration and Period in the generation locale
 - [apache/hugegraph#3356](https://github.com/apache/hugegraph/pull/3356) — feat(pd): add optional periodic partition leader balancing
 
 ## Stats
@@ -44,4 +43,4 @@ Java · JavaScript · TypeScript · React Native · Expo · Node.js · Express �
 
 ---
 
-<sub>Auto-updated 2026-11-22 14:01 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-09 19:57 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
