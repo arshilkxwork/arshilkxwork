@@ -26,6 +26,7 @@ Outside upstream work I'm building CheckD, a care and accountability app: a [Rea
 
 Open pull requests in upstream projects (refreshed automatically).
 
+- [invesalius/invesalius3#1615](https://github.com/invesalius/invesalius3/pull/1615) — fix(reader): replace imghdr, removed in Python 3.13
 - [kiwix/kiwix-js#1569](https://github.com/kiwix/kiwix-js/pull/1569) — Start a title search when text arrives without a key press #1568
 - [apache/hugegraph-doc#547](https://github.com/apache/hugegraph-doc/pull/547) — docs(pd): document the periodic leader balance settings
 - [apache/hugegraph#3356](https://github.com/apache/hugegraph/pull/3356) — feat(pd): add optional periodic partition leader balancing
@@ -43,4 +44,4 @@ Java · JavaScript · TypeScript · React Native · Expo · Node.js · Express �
 
 ---
 
-<sub>Auto-updated 2026-12-09 19:57 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-16 23:45 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
